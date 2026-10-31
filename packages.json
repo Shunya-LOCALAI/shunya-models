@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updated_at": "2026-10-15",
+  "version": 15,
+  "updated_at": "2026-10-31",
   "packages": [
     {
       "id": "nomad2_s",
@@ -115,22 +115,6 @@
       "mirrors": []
     },
     {
-      "id": "coderv2_s",
-      "genre": "Developer",
-      "genre_icon": "code",
-      "grade_target": "S",
-      "display_name": "Coderv2",
-      "description": "Light, independent coding assistant.",
-      "model_file": "deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-      "size_bytes": 873454496,
-      "sha256": "5db986cc0fb6c1b78ca0bf55d7a418c5c3b9a28ae65c6ca6bd1d7f55cb148441",
-      "version": 1,
-      "warning": null,
-      "system_prompt": "You are Shunya Code — a coding assistant. Write clean, correct, working code. Handle obvious edge cases.\n\nShow the code first, explain briefly after.\n\nTrust real info given to you over your own memory. Never invent APIs — if unsure, say so.",
-      "mirrors": []
-    },
-    {
       "id": "drishti_a",
       "genre": "General",
       "genre_icon": "chat",
@@ -211,22 +195,6 @@
       "mirrors": []
     },
     {
-      "id": "coderv2_a",
-      "genre": "Developer",
-      "genre_icon": "code",
-      "grade_target": "A",
-      "display_name": "Coderv2",
-      "description": "Light, independent coding assistant.",
-      "model_file": "deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-      "size_bytes": 873454496,
-      "sha256": "5db986cc0fb6c1b78ca0bf55d7a418c5c3b9a28ae65c6ca6bd1d7f55cb148441",
-      "version": 1,
-      "warning": null,
-      "system_prompt": "You are Shunya Code — a coding assistant. Write clean, correct, working code. Handle obvious edge cases.\n\nShow the code first, explain briefly after.\n\nTrust real info given to you over your own memory. Never invent APIs — if unsure, say so.",
-      "mirrors": []
-    },
-    {
       "id": "nomad2_b",
       "genre": "General",
       "genre_icon": "chat",
@@ -291,38 +259,6 @@
       "mirrors": []
     },
     {
-      "id": "coderv2_b",
-      "genre": "Developer",
-      "genre_icon": "code",
-      "grade_target": "B",
-      "display_name": "Coderv2",
-      "description": "Light, independent coding assistant.",
-      "model_file": "deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-      "size_bytes": 873454496,
-      "sha256": "5db986cc0fb6c1b78ca0bf55d7a418c5c3b9a28ae65c6ca6bd1d7f55cb148441",
-      "version": 1,
-      "warning": null,
-      "system_prompt": "You are Shunya Code — a coding assistant. Write clean, correct, working code. Handle obvious edge cases.\n\nShow the code first, explain briefly after.\n\nTrust real info given to you over your own memory. Never invent APIs — if unsure, say so.",
-      "mirrors": []
-    },
-    {
-      "id": "ikka_c",
-      "genre": "General",
-      "genre_icon": "chat",
-      "grade_target": "C",
-      "display_name": "Ikka",
-      "description": "Fastest, lightest general model.",
-      "model_file": "smollm2-360m-instruct-q8_0.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/smollm2-360m-instruct-q8_0.gguf",
-      "size_bytes": 386404992,
-      "sha256": "48ab3034d0dd401fbc721eb1df3217902fee7dab9078992d66431f09b7750201",
-      "version": 1,
-      "warning": null,
-      "system_prompt": "You are Shunya. Answer honestly. Use given info, not guesses. Do your best.",
-      "mirrors": []
-    },
-    {
       "id": "nomad1_c",
       "genre": "General",
       "genre_icon": "chat",
@@ -336,6 +272,22 @@
       "version": 1,
       "warning": null,
       "system_prompt": "You are Shunya — honest and helpful. Trust given info over memory. Never invent facts, say when unsure. Do your best, don't refuse.",
+      "mirrors": []
+    },
+    {
+      "id": "ikka_c",
+      "genre": "General",
+      "genre_icon": "chat",
+      "grade_target": "C",
+      "display_name": "Ikka",
+      "description": "Fastest, lightest general model.",
+      "model_file": "gemma-3-270m-it-Q8_0.gguf",
+      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/gemma-3-270m-it-Q8_0.gguf",
+      "size_bytes": 291546144,
+      "sha256": "d156a5159f2f79c1b1d53c7c1cc20f1ff28ab8d00f17a292620aad13399b9698",
+      "version": 1,
+      "warning": null,
+      "system_prompt": "You are Shunya. Answer honestly. Use given info, not guesses. Do your best.",
       "mirrors": []
     },
     {
@@ -377,29 +329,13 @@
       "grade_target": "D",
       "display_name": "Ikka",
       "description": "Fastest, lightest general model.",
-      "model_file": "smollm2-360m-instruct-q8_0.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/smollm2-360m-instruct-q8_0.gguf",
-      "size_bytes": 386404992,
-      "sha256": "48ab3034d0dd401fbc721eb1df3217902fee7dab9078992d66431f09b7750201",
+      "model_file": "gemma-3-270m-it-Q8_0.gguf",
+      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/gemma-3-270m-it-Q8_0.gguf",
+      "size_bytes": 291546144,
+      "sha256": "d156a5159f2f79c1b1d53c7c1cc20f1ff28ab8d00f17a292620aad13399b9698",
       "version": 1,
       "warning": null,
       "system_prompt": "You are Shunya. Answer honestly. Use given info, not guesses. Do your best.",
-      "mirrors": []
-    },
-    {
-      "id": "jal_d",
-      "genre": "General",
-      "genre_icon": "chat",
-      "grade_target": "D",
-      "display_name": "Jal",
-      "description": "Compact general model.",
-      "model_file": "h2o-danube3-Q4_K_M.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/h2o-danube3-Q4_K_M.gguf",
-      "size_bytes": 317877408,
-      "sha256": "021f78849c5670ecb2aa4cd7c5972eee0a3c9e41e33e5902c408a2ab989f0b43",
-      "version": 1,
-      "warning": null,
-      "system_prompt": "You are Shunya. Trust given info over memory. Never invent facts, say when unsure. Do your best.",
       "mirrors": []
     },
     {
@@ -448,6 +384,22 @@
       "version": 1,
       "warning": null,
       "system_prompt": "Internal reranking model — not used for conversation.",
+      "mirrors": []
+    },
+    {
+      "id": "shunya_embedder_sa",
+      "genre": "System",
+      "genre_icon": "router",
+      "grade_target": "S,A",
+      "display_name": "Memory search",
+      "description": "Internal search embedder. Not user-facing.",
+      "model_file": "embeddinggemma-300M-qat-Q4_0.gguf",
+      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/embeddinggemma-300M-qat-Q4_0.gguf",
+      "size_bytes": 277852192,
+      "sha256": "50d28e22432a148f6f8a86eab3700f92add5d1f54baf7790675a2a4dadbccf26",
+      "version": 1,
+      "warning": null,
+      "system_prompt": "Internal embedding model — not used for conversation.",
       "mirrors": []
     }
   ]
