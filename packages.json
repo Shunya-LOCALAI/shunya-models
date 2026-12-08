@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updated_at": "2026-10-31",
+  "version": 17,
+  "updated_at": "2026-12-08",
   "packages": [
     {
       "id": "nomad2_s",
@@ -355,20 +355,66 @@
       "mirrors": []
     },
     {
-      "id": "shunya_specialist",
+      "id": "shunya_librarian_sa",
       "genre": "System",
       "genre_icon": "router",
-      "grade_target": "S,A,B",
-      "display_name": "Router",
-      "description": "Internal query-routing model. Not user-facing.",
-      "model_file": "shunya_specialist_q4_k_m.gguf",
-      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/shunya_specialist_q4_k_m.gguf",
-      "size_bytes": 397807552,
-      "sha256": "df8da0cdd953e7d9487628df72e5aa4e8ffaa9eacb24d31836acbfd855f7aecd",
-      "version": 2,
+      "grade_target": "S,A",
+      "display_name": "Librarian",
+      "description": "Internal memory and routing model. Not user-facing.",
+      "model_file": "shunya_librarian_sa_q8_0.gguf",
+      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/shunya_librarian_sa_q8_0.gguf",
+      "size_bytes": 639446880,
+      "sha256": "7c60ff613b3004ba579c63280a8be60cf8c489ee48882e7eed471ce4c90e94a1",
+      "version": 1,
       "warning": null,
-      "system_prompt": "Internal routing model — not used for conversation.",
-      "mirrors": []
+      "system_prompt": "Internal librarian model — not used for conversation.",
+      "mirrors": [],
+      "librarian": {
+        "contract": 1,
+        "base": "qwen3",
+        "n_ctx": 2048,
+        "jobs": [
+          "route",
+          "flag",
+          "facts",
+          "episode",
+          "note",
+          "condense",
+          "title",
+          "tidy"
+        ]
+      }
+    },
+    {
+      "id": "shunya_librarian_b",
+      "genre": "System",
+      "genre_icon": "router",
+      "grade_target": "B",
+      "display_name": "Librarian",
+      "description": "Internal memory and routing model. Not user-facing.",
+      "model_file": "shunya_librarian_b_q4_k_m.gguf",
+      "download_url": "https://huggingface.co/Shunya-server/shunya-models/resolve/main/shunya_librarian_b_q4_k_m.gguf",
+      "size_bytes": 397807584,
+      "sha256": "8b892e5e0aa73fe09af183d8cda2452bb7260f93a995430cd8b160f950bfb4c3",
+      "version": 1,
+      "warning": null,
+      "system_prompt": "Internal librarian model — not used for conversation.",
+      "mirrors": [],
+      "librarian": {
+        "contract": 1,
+        "base": "qwen25",
+        "n_ctx": 2048,
+        "jobs": [
+          "route",
+          "flag",
+          "facts",
+          "episode",
+          "note",
+          "condense",
+          "title",
+          "tidy"
+        ]
+      }
     },
     {
       "id": "shunya_reranker_sa",
